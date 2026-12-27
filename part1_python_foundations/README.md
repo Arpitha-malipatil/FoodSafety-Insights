@@ -58,3 +58,4 @@ The project uses the synthetic datasets provided for the FoodSafety Insights ass
 
 AI Assistance
 AI assistance was used for guidance, debugging and documentation during development.
+Part 1 demonstrates Python functions, loops, exception handling, scope, sets, dictionaries, tuples and rule-based risk classification.
