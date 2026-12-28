@@ -93,3 +93,7 @@ pip install pandas numpy matplotlib seaborn
 Conclusion
 
 This analysis demonstrates how Python-based data analysis and visualization can help identify inspection patterns, compare business categories and support data-driven inspection prioritisation.
+
+## Project Status
+
+Part 3 analysis, visualizations, datasets, and documentation are complete.
